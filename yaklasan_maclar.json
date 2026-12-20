@@ -1,37 +1,49 @@
-{
-  "app": "XTV",
-  "version": 1,
-  "timezone": "Europe/Istanbul",
-  "updated_at": "2026-12-18",
-  "source": "TFF haftalık maç programı",
-  "matches": [
-    {
-      "competition": "Trendyol Süper Lig",
-      "home": "Kasımpaşa A.Ş.",
-      "away": "Fenerbahçe A.Ş.",
-      "date": "2026-12-18",
-      "time": "20:00"
+      "home_team": "Gençlerbirliği",
+      "away_team": "Göztepe",
+      "match_date": "2027-01-30",
+      "match_time": "16:00"
     },
     {
-      "competition": "Trendyol Süper Lig",
-      "home": "Galatasaray A.Ş.",
-      "away": "Corendon Alanyaspor",
-      "date": "2026-12-19",
-      "time": "19:00"
+      "home_team": "Başakşehir",
+      "away_team": "Trabzonspor",
+      "match_date": "2027-01-30",
+      "match_time": "19:00"
     },
     {
-      "competition": "Trendyol Süper Lig",
-      "home": "Beşiktaş A.Ş.",
-      "away": "Çaykur Rizespor A.Ş.",
-      "date": "2026-12-20",
-      "time": "19:00"
+      "home_team": "Gaziantep FK",
+      "away_team": "Eyüpspor",
+      "match_date": "2027-01-31",
+      "match_time": "13:30"
     },
     {
-      "competition": "Trendyol Süper Lig",
-      "home": "Trabzonspor A.Ş.",
-      "away": "Kocaelispor",
-      "date": "2026-12-21",
-      "time": "20:00"
+      "home_team": "Konyaspor",
+      "away_team": "Fenerbahçe",
+      "match_date": "2027-01-31",
+      "match_time": "16:00"
+    },
+    {
+      "home_team": "Samsunspor",
+      "away_team": "Rizespor",
+      "match_date": "2027-01-31",
+      "match_time": "16:00"
+    },
+    {
+      "home_team": "Amed",
+      "away_team": "Kocaelispor",
+      "match_date": "2027-01-31",
+      "match_time": "Henüz belirlenmedi"
+    },
+    {
+      "home_team": "Galatasaray",
+      "away_team": "Erzurumspor",
+      "match_date": "2027-01-31",
+      "match_time": "19:00"
+    },
+    {
+      "home_team": "Beşiktaş",
+      "away_team": "Alanyaspor",
+      "match_date": "2027-02-01",
+      "match_time": "20:00"
     }
   ]
 }
